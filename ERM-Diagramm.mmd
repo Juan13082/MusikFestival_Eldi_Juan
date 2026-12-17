@@ -1,3 +1,9 @@
+erDiagram
+    GENRE ||--o{ ARTIST : "gehoert zu"
+    ARTIST ||--o{ AUFTRITT : "hat"
+    BUEHNE ||--o{ AUFTRITT : "findet statt auf"
+    AUFTRITT ||--o{ TICKET : "verkauft"
+
 GENRE {
         int GenreID PK
         varchar Bezeichnung
