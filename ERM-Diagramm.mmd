@@ -1,0 +1,12 @@
+GENRE {
+        int GenreID PK
+        varchar Bezeichnung
+    }
+ 
+    ARTIST {
+        int ArtistID PK
+        varchar Name
+        varchar Herkunftsland
+        int AnzahlMitglieder
+        int GenreID FK
+    }
