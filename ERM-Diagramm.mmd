@@ -16,3 +16,29 @@ GENRE {
         int AnzahlMitglieder
         int GenreID FK
     }
+BUEHNE {
+        int BuehneID PK
+        varchar Name
+        int Kapazitaet
+        bit IstUeberdacht
+    }
+ 
+    AUFTRITT {
+        int AuftrittID PK
+        int ArtistID FK
+        int BuehneID FK
+        date Datum
+        time Startzeit
+        int DauerMin
+        decimal Gage
+        bit IstHeadliner
+    }
+ 
+    TICKET {
+        int TicketID PK
+        int AuftrittID FK
+        varchar Kaeufername
+        decimal Preis
+        date Kaufdatum
+        bit IstVIP
+    }
